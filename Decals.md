@@ -16,7 +16,6 @@ A bunch of rotating cogwheels!
 Adams addons is needed for these to work properly
 You can modify the rotation speed with auspicious helper entity modifier!
 
-<img width="534" height="718" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/e608e937-6cc1-4332-9fe0-e86fbffdd91b" />
 <img width="200" height="269" alt="ezgif com-resize" src="https://github.com/user-attachments/assets/7952a3f7-79e4-4f84-967a-3475e0f6bc63" />
 
 
