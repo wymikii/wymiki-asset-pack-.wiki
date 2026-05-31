@@ -40,5 +40,3 @@ Another cool recolor is this one from the third picture: ``(8b66b1,b07fb0)-(#7f5
 
 
 ***
-
-
