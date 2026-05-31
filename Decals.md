@@ -10,6 +10,14 @@ I'm planning to make more in the future, but these are the ones I have so far
 
 <img width="572" height="432" alt="image_2026-04-02_005851628" src="https://github.com/user-attachments/assets/5eba1821-5b9a-4918-a7c5-788475837881" />
 
+***
+# Cogs
+A bunch of rotating cogwheels!
+Adams addons is needed for these to work properly
+You can modify the rotation speed with auspicious helper entity modifier!
+
+<img width="534" height="718" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/e608e937-6cc1-4332-9fe0-e86fbffdd91b" />
+
 
 ***
 
